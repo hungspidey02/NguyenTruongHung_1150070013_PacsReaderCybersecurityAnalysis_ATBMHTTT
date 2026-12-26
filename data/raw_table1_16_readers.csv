@@ -1,0 +1,17 @@
+﻿reader,vendor,BT,SC,125,Other,W,C,O,S,L,B,T,K
+HID Mini Prox,HID Global,0,0,1,,1,1,0,0,1,1,0,0
+HID iCLASS SE R10,HID Global,0,1,0,,1,1,0,0,1,1,0,0
+HID iCLASS SE RMK40,HID Global,0,1,1,Magnetic Stripe,1,1,0,0,1,1,0,1
+HID iCLASS SE RKLB40,HID Global,0,1,0,Fingerprint,1,1,0,0,1,1,1,0
+HID Signo 20K Reader,HID Global,1,1,1,,1,0,0,0,1,1,0,0
+HID Signo Biometric Reader 25B,HID Global,1,1,0,Fingerprint,0,0,1,0,1,1,0,0
+3millID 3MIL-R11330,3millID,1,1,1,,1,1,1,0,1,1,0,0
+3millID 3MIL-R11325,3millID,1,1,1,,1,1,1,0,1,1,0,1
+Allegion/Schlage MTB11,Allegion/Schlage,0,1,1,,1,1,1,0,1,1,0,0
+Allegion/Schlage MTKB15,Allegion/Schlage,0,1,1,,1,1,1,0,1,1,0,1
+Farpointe Data P500,Farpointe Data,0,0,1,,1,1,0,0,1,1,0,0
+Farpointe Data CSR-6.4L,Farpointe Data,1,1,0,,1,1,1,0,1,1,0,1
+STid ARC16/BT Easyline,STid,1,1,0,,1,1,1,1,1,1,0,0
+STid ARCS-B/BT Easyline,STid,1,1,0,,1,1,1,1,1,1,0,1
+WaveLynx ET-10,WaveLynx,1,1,1,,1,0,1,0,1,1,0,0
+WaveLynx ET-25,WaveLynx,1,1,1,,1,0,0,1,1,1,0,1

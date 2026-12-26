@@ -1,0 +1,201 @@
+{
+  "baselines_on_cleaned_truth": {
+    "Original Fig.25 Qualitative (Any Yellow)": {
+      "tp": 9,
+      "tn": 1,
+      "fp": 6,
+      "fn": 0,
+      "accuracy": 62.5,
+      "precision": 60.0,
+      "recall": 100.0,
+      "f1": 75.0,
+      "fpr": 85.71
+    },
+    "Card/Air-Only Baseline (125kHz/MagStripe)": {
+      "tp": 9,
+      "tn": 5,
+      "fp": 2,
+      "fn": 0,
+      "accuracy": 87.5,
+      "precision": 81.82,
+      "recall": 100.0,
+      "f1": 90.0,
+      "fpr": 28.57
+    },
+    "Panel-Only Baseline (Wiegand without OSDP)": {
+      "tp": 4,
+      "tn": 7,
+      "fp": 0,
+      "fn": 5,
+      "accuracy": 68.75,
+      "precision": 100.0,
+      "recall": 44.44,
+      "f1": 61.54,
+      "fpr": 0.0
+    }
+  },
+  "ml_surrogates_cleaned": {
+    "Logistic Regression (L2)": {
+      "loocv": {
+        "tp": 9,
+        "tn": 4,
+        "fp": 3,
+        "fn": 0,
+        "accuracy": 81.25,
+        "precision": 75.0,
+        "recall": 100.0,
+        "f1": 85.71,
+        "fpr": 42.86,
+        "mean_train_acc": 90.0,
+        "gen_gap": 8.75
+      },
+      "kfold_4": {
+        "cv_acc_mean": 86.25,
+        "cv_acc_std": 2.8,
+        "cv_f1_mean": 89.14,
+        "cv_f1_std": 1.92,
+        "train_acc_mean": 93.45
+      }
+    },
+    "Decision Tree (CART, depth=3)": {
+      "loocv": {
+        "tp": 5,
+        "tn": 5,
+        "fp": 2,
+        "fn": 4,
+        "accuracy": 62.5,
+        "precision": 71.43,
+        "recall": 55.56,
+        "f1": 62.5,
+        "fpr": 28.57,
+        "mean_train_acc": 93.75,
+        "gen_gap": 31.25
+      },
+      "kfold_4": {
+        "cv_acc_mean": 76.25,
+        "cv_acc_std": 5.23,
+        "cv_f1_mean": 77.76,
+        "cv_f1_std": 6.81,
+        "train_acc_mean": 94.6
+      }
+    },
+    "k-NN (k=3)": {
+      "loocv": {
+        "tp": 6,
+        "tn": 3,
+        "fp": 4,
+        "fn": 3,
+        "accuracy": 56.25,
+        "precision": 60.0,
+        "recall": 66.67,
+        "f1": 63.16,
+        "fpr": 57.14,
+        "mean_train_acc": 92.08,
+        "gen_gap": 35.83
+      },
+      "kfold_4": {
+        "cv_acc_mean": 58.75,
+        "cv_acc_std": 5.59,
+        "cv_f1_mean": 66.45,
+        "cv_f1_std": 6.25,
+        "train_acc_mean": 86.4
+      }
+    },
+    "Bernoulli Naive Bayes": {
+      "loocv": {
+        "tp": 9,
+        "tn": 5,
+        "fp": 2,
+        "fn": 0,
+        "accuracy": 87.5,
+        "precision": 81.82,
+        "recall": 100.0,
+        "f1": 90.0,
+        "fpr": 28.57,
+        "mean_train_acc": 87.5,
+        "gen_gap": 0.0
+      },
+      "kfold_4": {
+        "cv_acc_mean": 87.5,
+        "cv_acc_std": 0.0,
+        "cv_f1_mean": 90.0,
+        "cv_f1_std": 0.0,
+        "train_acc_mean": 87.0
+      }
+    }
+  },
+  "raw_uncleaned_features_vs_cleaned_truth": {
+    "Logistic Regression (L2)": {
+      "tp": 9,
+      "tn": 6,
+      "fp": 1,
+      "fn": 0,
+      "accuracy": 93.75,
+      "precision": 90.0,
+      "recall": 100.0,
+      "f1": 94.74,
+      "fpr": 14.29
+    },
+    "Decision Tree (CART, depth=3)": {
+      "tp": 8,
+      "tn": 6,
+      "fp": 1,
+      "fn": 1,
+      "accuracy": 87.5,
+      "precision": 88.89,
+      "recall": 88.89,
+      "f1": 88.89,
+      "fpr": 14.29
+    }
+  },
+  "statistical_inference": {
+    "paired_perm_cleaning_capability_p": 0.0625,
+    "paired_perm_cleaning_score_p": 0.5,
+    "mann_whitney_125khz_vs_no125": {
+      "u_stat": 0.0,
+      "p_exact": 0.000229,
+      "n1": 11,
+      "n2": 5
+    },
+    "mann_whitney_high_vs_nonhigh": {
+      "u_stat": 0.0,
+      "p_exact": 8.7e-05,
+      "n1": 9,
+      "n2": 7
+    },
+    "fisher_exact_125khz_high_tier": {
+      "table_2x2": [
+        [
+          9,
+          2
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "p_exact": 0.004808
+    },
+    "spearman_legacy_count_vs_score": {
+      "rho": 0.6548,
+      "t_stat": 3.2413
+    },
+    "bootstrap_95ci": {
+      "all_16_readers": {
+        "mean": 6.375,
+        "ci_low": 5.5,
+        "ci_high": 7.25
+      },
+      "with_125khz_n11": {
+        "mean": 7.364,
+        "ci_low": 6.818,
+        "ci_high": 7.955
+      },
+      "without_125khz_n5": {
+        "mean": 4.2,
+        "ci_low": 3.3,
+        "ci_high": 4.9
+      }
+    }
+  }
+}

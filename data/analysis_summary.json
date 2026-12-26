@@ -1,0 +1,537 @@
+{
+  "n_readers": 16,
+  "n_vendors": 6,
+  "vendors": {
+    "HID Global": 6,
+    "3millID": 2,
+    "Allegion/Schlage": 2,
+    "Farpointe Data": 2,
+    "STid": 2,
+    "WaveLynx": 2
+  },
+  "raw_stats": {
+    "BT": {
+      "count": 9,
+      "pct": 56.25
+    },
+    "SC": {
+      "count": 14,
+      "pct": 87.5
+    },
+    "125": {
+      "count": 10,
+      "pct": 62.5
+    },
+    "W": {
+      "count": 15,
+      "pct": 93.75
+    },
+    "C": {
+      "count": 12,
+      "pct": 75.0
+    },
+    "O": {
+      "count": 9,
+      "pct": 56.25
+    },
+    "S": {
+      "count": 3,
+      "pct": 18.75
+    },
+    "L": {
+      "count": 16,
+      "pct": 100.0
+    },
+    "B": {
+      "count": 16,
+      "pct": 100.0
+    },
+    "T": {
+      "count": 1,
+      "pct": 6.25
+    },
+    "K": {
+      "count": 6,
+      "pct": 37.5
+    },
+    "Other": {
+      "count": 3,
+      "pct": 18.75
+    }
+  },
+  "clean_stats": {
+    "BT": {
+      "count": 9,
+      "pct": 56.25
+    },
+    "SC": {
+      "count": 14,
+      "pct": 87.5
+    },
+    "125": {
+      "count": 11,
+      "pct": 68.75
+    },
+    "W": {
+      "count": 15,
+      "pct": 93.75
+    },
+    "C": {
+      "count": 14,
+      "pct": 87.5
+    },
+    "O": {
+      "count": 12,
+      "pct": 75.0
+    },
+    "S": {
+      "count": 2,
+      "pct": 12.5
+    },
+    "L": {
+      "count": 16,
+      "pct": 100.0
+    },
+    "B": {
+      "count": 16,
+      "pct": 100.0
+    },
+    "T": {
+      "count": 1,
+      "pct": 6.25
+    },
+    "K": {
+      "count": 8,
+      "pct": 50.0
+    },
+    "Other": {
+      "count": 3,
+      "pct": 18.75
+    }
+  },
+  "cleaned_rows": [
+    {
+      "reader": "HID Mini Prox",
+      "vendor": "HID Global",
+      "BT": 0,
+      "SC": 0,
+      "125": 1,
+      "Other": "",
+      "W": 1,
+      "C": 1,
+      "O": 0,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 0
+    },
+    {
+      "reader": "HID iCLASS SE R10",
+      "vendor": "HID Global",
+      "BT": 0,
+      "SC": 1,
+      "125": 1,
+      "Other": "",
+      "W": 1,
+      "C": 1,
+      "O": 1,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 0
+    },
+    {
+      "reader": "HID iCLASS SE RMK40",
+      "vendor": "HID Global",
+      "BT": 0,
+      "SC": 1,
+      "125": 1,
+      "Other": "Magnetic Stripe",
+      "W": 1,
+      "C": 1,
+      "O": 0,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 1
+    },
+    {
+      "reader": "HID iCLASS SE RKLB40",
+      "vendor": "HID Global",
+      "BT": 0,
+      "SC": 1,
+      "125": 0,
+      "Other": "Fingerprint",
+      "W": 1,
+      "C": 1,
+      "O": 1,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 1,
+      "K": 1
+    },
+    {
+      "reader": "HID Signo 20K Reader",
+      "vendor": "HID Global",
+      "BT": 1,
+      "SC": 1,
+      "125": 1,
+      "Other": "",
+      "W": 1,
+      "C": 0,
+      "O": 0,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 1
+    },
+    {
+      "reader": "HID Signo Biometric Reader 25B",
+      "vendor": "HID Global",
+      "BT": 1,
+      "SC": 1,
+      "125": 0,
+      "Other": "Fingerprint",
+      "W": 0,
+      "C": 0,
+      "O": 1,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 0
+    },
+    {
+      "reader": "3millID 3MIL-R11330",
+      "vendor": "3millID",
+      "BT": 1,
+      "SC": 1,
+      "125": 1,
+      "Other": "",
+      "W": 1,
+      "C": 1,
+      "O": 1,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 0
+    },
+    {
+      "reader": "3millID 3MIL-R11325",
+      "vendor": "3millID",
+      "BT": 1,
+      "SC": 1,
+      "125": 1,
+      "Other": "",
+      "W": 1,
+      "C": 1,
+      "O": 1,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 1
+    },
+    {
+      "reader": "Allegion/Schlage MTB11",
+      "vendor": "Allegion/Schlage",
+      "BT": 0,
+      "SC": 1,
+      "125": 1,
+      "Other": "",
+      "W": 1,
+      "C": 1,
+      "O": 1,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 0
+    },
+    {
+      "reader": "Allegion/Schlage MTKB15",
+      "vendor": "Allegion/Schlage",
+      "BT": 0,
+      "SC": 1,
+      "125": 1,
+      "Other": "",
+      "W": 1,
+      "C": 1,
+      "O": 1,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 1
+    },
+    {
+      "reader": "Farpointe Data P500",
+      "vendor": "Farpointe Data",
+      "BT": 0,
+      "SC": 0,
+      "125": 1,
+      "Other": "",
+      "W": 1,
+      "C": 1,
+      "O": 0,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 0
+    },
+    {
+      "reader": "Farpointe Data CSR-6.4L",
+      "vendor": "Farpointe Data",
+      "BT": 1,
+      "SC": 1,
+      "125": 0,
+      "Other": "",
+      "W": 1,
+      "C": 1,
+      "O": 1,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 1
+    },
+    {
+      "reader": "STid ARC16/BT Easyline",
+      "vendor": "STid",
+      "BT": 1,
+      "SC": 1,
+      "125": 0,
+      "Other": "",
+      "W": 1,
+      "C": 1,
+      "O": 1,
+      "S": 1,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 0
+    },
+    {
+      "reader": "STid ARCS-B/BT Easyline",
+      "vendor": "STid",
+      "BT": 1,
+      "SC": 1,
+      "125": 0,
+      "Other": "",
+      "W": 1,
+      "C": 1,
+      "O": 1,
+      "S": 1,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 1
+    },
+    {
+      "reader": "WaveLynx ET-10",
+      "vendor": "WaveLynx",
+      "BT": 1,
+      "SC": 1,
+      "125": 1,
+      "Other": "",
+      "W": 1,
+      "C": 1,
+      "O": 1,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 0
+    },
+    {
+      "reader": "WaveLynx ET-25",
+      "vendor": "WaveLynx",
+      "BT": 1,
+      "SC": 1,
+      "125": 1,
+      "Other": "",
+      "W": 1,
+      "C": 1,
+      "O": 1,
+      "S": 0,
+      "L": 1,
+      "B": 1,
+      "T": 0,
+      "K": 1
+    }
+  ],
+  "exposure_profiles": [
+    {
+      "reader": "HID Mini Prox",
+      "vendor": "HID Global",
+      "air": 3.0,
+      "panel": 4.0,
+      "ui": 0.0,
+      "total": 7.0,
+      "tier": "Cao (Legacy / Rủi ro kép)"
+    },
+    {
+      "reader": "HID iCLASS SE R10",
+      "vendor": "HID Global",
+      "air": 3.5,
+      "panel": 2.5,
+      "ui": 0.0,
+      "total": 6.0,
+      "tier": "Trung bình (Đa giao thức chuyển tiếp)"
+    },
+    {
+      "reader": "HID iCLASS SE RMK40",
+      "vendor": "HID Global",
+      "air": 3.5,
+      "panel": 4.0,
+      "ui": 1.0,
+      "total": 8.5,
+      "tier": "Cao (Legacy / Rủi ro kép)"
+    },
+    {
+      "reader": "HID iCLASS SE RKLB40",
+      "vendor": "HID Global",
+      "air": 0.5,
+      "panel": 2.5,
+      "ui": 1.5,
+      "total": 4.5,
+      "tier": "Trung bình (Đa giao thức chuyển tiếp)"
+    },
+    {
+      "reader": "HID Signo 20K Reader",
+      "vendor": "HID Global",
+      "air": 4.5,
+      "panel": 4.0,
+      "ui": 1.0,
+      "total": 9.5,
+      "tier": "Cao (Legacy / Rủi ro kép)"
+    },
+    {
+      "reader": "HID Signo Biometric Reader 25B",
+      "vendor": "HID Global",
+      "air": 1.5,
+      "panel": 1.0,
+      "ui": 0.0,
+      "total": 2.5,
+      "tier": "Thấp (Chỉ truyền thông mã hóa / Sinh trắc)"
+    },
+    {
+      "reader": "3millID 3MIL-R11330",
+      "vendor": "3millID",
+      "air": 4.5,
+      "panel": 2.5,
+      "ui": 0.0,
+      "total": 7.0,
+      "tier": "Cao (Legacy / Rủi ro kép)"
+    },
+    {
+      "reader": "3millID 3MIL-R11325",
+      "vendor": "3millID",
+      "air": 4.5,
+      "panel": 2.5,
+      "ui": 1.0,
+      "total": 8.0,
+      "tier": "Cao (Legacy / Rủi ro kép)"
+    },
+    {
+      "reader": "Allegion/Schlage MTB11",
+      "vendor": "Allegion/Schlage",
+      "air": 3.5,
+      "panel": 2.5,
+      "ui": 0.0,
+      "total": 6.0,
+      "tier": "Trung bình (Đa giao thức chuyển tiếp)"
+    },
+    {
+      "reader": "Allegion/Schlage MTKB15",
+      "vendor": "Allegion/Schlage",
+      "air": 3.5,
+      "panel": 2.5,
+      "ui": 1.0,
+      "total": 7.0,
+      "tier": "Cao (Legacy / Rủi ro kép)"
+    },
+    {
+      "reader": "Farpointe Data P500",
+      "vendor": "Farpointe Data",
+      "air": 3.0,
+      "panel": 4.0,
+      "ui": 0.0,
+      "total": 7.0,
+      "tier": "Cao (Legacy / Rủi ro kép)"
+    },
+    {
+      "reader": "Farpointe Data CSR-6.4L",
+      "vendor": "Farpointe Data",
+      "air": 1.5,
+      "panel": 2.5,
+      "ui": 1.0,
+      "total": 5.0,
+      "tier": "Trung bình (Đa giao thức chuyển tiếp)"
+    },
+    {
+      "reader": "STid ARC16/BT Easyline",
+      "vendor": "STid",
+      "air": 1.5,
+      "panel": 2.5,
+      "ui": 0.0,
+      "total": 4.0,
+      "tier": "Trung bình (Đa giao thức chuyển tiếp)"
+    },
+    {
+      "reader": "STid ARCS-B/BT Easyline",
+      "vendor": "STid",
+      "air": 1.5,
+      "panel": 2.5,
+      "ui": 1.0,
+      "total": 5.0,
+      "tier": "Trung bình (Đa giao thức chuyển tiếp)"
+    },
+    {
+      "reader": "WaveLynx ET-10",
+      "vendor": "WaveLynx",
+      "air": 4.5,
+      "panel": 2.5,
+      "ui": 0.0,
+      "total": 7.0,
+      "tier": "Cao (Legacy / Rủi ro kép)"
+    },
+    {
+      "reader": "WaveLynx ET-25",
+      "vendor": "WaveLynx",
+      "air": 4.5,
+      "panel": 2.5,
+      "ui": 1.0,
+      "total": 8.0,
+      "tier": "Cao (Legacy / Rủi ro kép)"
+    }
+  ],
+  "tier_counts": {
+    "Cao (Legacy / Rủi ro kép)": 9,
+    "Trung bình (Đa giao thức chuyển tiếp)": 6,
+    "Thấp (Chỉ truyền thông mã hóa / Sinh trắc)": 1
+  },
+  "case_study": {
+    "legacy_wiegand_125": {
+      "air": 3.5,
+      "panel": 4.0,
+      "ui": 0.0,
+      "total": 7.5,
+      "tier": "Cao (Legacy / Rủi ro kép)"
+    },
+    "hardened_osdp_sc": {
+      "air": 0.5,
+      "panel": 1.0,
+      "ui": 0.0,
+      "total": 1.5,
+      "tier": "Thấp (Chỉ truyền thông mã hóa / Sinh trắc)"
+    }
+  }
+}
