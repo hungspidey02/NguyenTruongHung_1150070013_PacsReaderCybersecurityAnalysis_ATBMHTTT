@@ -38,7 +38,7 @@ pacs-reader-cybersecurity-analysis/
 │   ├── run_full_experiments.py                  # Huấn luyện đối chứng ML (LOOCV/4-Fold) & kiểm định suy luận
 │   ├── generate_report_figures.py               # Sinh/kiểm tra 4 hình vẽ & biểu đồ PNG (Hình 3.1–6.1)
 │   ├── export_excel.py                          # Xuất bảng tính Excel 5 sheet dùng công thức động
-│   └── build_slides.py                          # Xuất bộ slide báo cáo 15 trang (.pptx)
+│   └── build_slides.py                          # (Tùy chọn) Script tạo slide báo cáo 15 trang (.pptx)
 ├── data/                                        # Dữ liệu đầu vào/ra (CSV & JSON)
 │   ├── raw_table1_16_readers.csv                # Dữ liệu thô số hóa từ Table 1 gốc
 │   ├── cleaned_table1_16_readers.csv            # Dữ liệu sau làm sạch kèm điểm & mức phơi nhiễm
@@ -49,9 +49,8 @@ pacs-reader-cybersecurity-analysis/
 │   ├── Hinh_4_1_KienTruc_Hybrid_4Tang.png       # Hình 4.1. Kiến trúc mô hình Hybrid 4 tầng kết hợp Anatomy + CIA Risk Scoring
 │   ├── Hinh_5_1_DoiChung_MoHinh_HuanLuyen.png   # Hình 5.1. Đối chứng mô hình liên quan & Đánh giá độ khớp huấn luyện (n = 16)
 │   └── Hinh_6_1_MoHinh_PACS_ChuanCung.png       # Hình 6.1. Mô hình minh họa kiến trúc triển khai PACS
-└── docs/                                        # Tài liệu bảng biểu & slide minh họa đi kèm
-    ├── AccessControlReader_2026_Data_Analysis.xlsx
-    └── BaoCao_CuoiKy_AccessControlReader_2026.pptx
+└── docs/                                        # Bảng biểu thống kê & phân tích đi kèm
+    └── AccessControlReader_2026_Data_Analysis.xlsx
 ```
 
 ---
@@ -77,7 +76,6 @@ Lệnh trên sẽ lần lượt thực thi:
 2. `src/run_full_experiments.py` → Chạy đối chứng 7 mô hình + kiểm định thống kê suy luận, xuất `data/full_experiment_results.json`.
 3. `src/generate_report_figures.py` → Tạo/kiểm tra 4 hình vẽ & biểu đồ khớp với báo cáo Word trong `figures/`.
 4. `src/export_excel.py` → Tạo bảng tính `docs/AccessControlReader_2026_Data_Analysis.xlsx`.
-5. `src/build_slides.py` → Tạo bộ slide `docs/BaoCao_CuoiKy_AccessControlReader_2026.pptx`.
 
 Hoặc có thể chạy riêng từng script trong thư mục `src/` tùy nhu cầu kiểm tra.
 

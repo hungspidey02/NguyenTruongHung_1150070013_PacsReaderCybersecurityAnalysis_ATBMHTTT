@@ -10,11 +10,10 @@ ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
 
 PIPELINE_STEPS = [
-    ("1/5", "Số hóa Table 1, làm sạch dữ liệu & tính điểm CIA", "analyze_paper_data.py"),
-    ("2/5", "Huấn luyện mô hình đối chứng & kiểm định suy luận thống kê", "run_full_experiments.py"),
-    ("3/5", "Tạo & kiểm tra 4 hình ảnh biểu đồ báo cáo Word (figures/)", "generate_report_figures.py"),
-    ("4/5", "Xuất bảng tính Excel tổng hợp (5 sheets)", "export_excel.py"),
-    ("5/5", "Xuất bộ slide báo cáo 15 trang (.pptx)", "build_slides.py"),
+    ("1/4", "Số hóa Table 1, làm sạch dữ liệu & tính điểm CIA", "analyze_paper_data.py"),
+    ("2/4", "Huấn luyện mô hình đối chứng & kiểm định suy luận thống kê", "run_full_experiments.py"),
+    ("3/4", "Tạo & kiểm tra 4 hình ảnh biểu đồ báo cáo Word (figures/)", "generate_report_figures.py"),
+    ("4/4", "Xuất bảng tính Excel tổng hợp (5 sheets)", "export_excel.py"),
 ]
 
 
